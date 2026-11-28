@@ -87,19 +87,13 @@
   <img src="https://skillicons.dev/icons?i=wordpress" height="40" alt="wordpress logo"  />
 </div>
 
-###
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=SharonHimay&theme=default&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=SharonHimay&theme=default&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=SharonHimay&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/SharonHimay/SharonHimay/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/SharonHimay/SharonHimay/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
 
-###
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SharonHimay/SharonHimay/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SharonHimay/SharonHimay/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/SharonHimay/SharonHimay/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 ###
